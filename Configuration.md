@@ -16,8 +16,9 @@ telegram:
 ```
 
 # Supported services
- - Telegram
+ - [Telegram](#telegram)
 
 ## Telegram
- - https://t.me/botfather
- - @chatIDrobot
+`bot_token` could be received from the [@botfather](https://t.me/botfather)
+
+Currently M2A can send notification only to one `chat_ids`. You can view it with [@chatIDrobot](https://t.me/ChatIDRobot).
