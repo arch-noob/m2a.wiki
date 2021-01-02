@@ -1,8 +1,9 @@
 # Example configuration
 
-
 ```yaml
+# /usr/share/m2a/m2a.yaml.example
 # ~/.config/m2a/m2a.yaml
+
 m2a:
   port: 12525 # listening port
   notify:
